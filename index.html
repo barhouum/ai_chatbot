@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Ai Chatbot</h1>
+    <div id="cbx">
+    <p><b> AI: </b>Welcome! How can i help you today?</p>
+    </div>
+    <div class="icr">
+        <input type="text" id="ic" placeholder="Type your message here..." onkeydown="handleEnter(event)">
+        <input type="button" onclick="sendMessage()" value="send" id="b1">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
